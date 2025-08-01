@@ -1,0 +1,9 @@
+.calendar_section {
+    display: flex;
+    flex-wrap: wrap;
+}
+.p {
+    margin: 0;
+    margin-left: 50px;
+    
+}
